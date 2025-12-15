@@ -1,0 +1,98 @@
+@estilo_letra: Arial, Helvetica, sans-serif;
+@text-color: #0c4d0f;
+@color-click-boton: #188200;
+@color-fondo: #f2f2f2;
+@color-tabla-header: #dce8dc;
+@color-borde: #b6d0b6;
+
+body {
+    font-family: @estilo_letra;
+    background-color: @color-fondo;
+    margin: 0;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+
+    .contenedor {
+        width: 80%;
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px fade(@text-color, 20%);
+    }
+
+    h2 {
+        color: @text-color;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .acciones-superior {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 25px;
+
+        form {
+            margin: 0;
+        }
+    }
+
+    .Buscador {
+        margin-bottom: 25px;
+
+        form {
+            display: flex;
+            gap: 15px;
+
+            input[type="text"] {
+                flex: 1;
+                padding: 8px;
+                border: 2px solid @color-borde;
+                border-radius: 8px;
+                font-size: 16px;
+            }
+        }
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+
+        th {
+            background-color: @color-tabla-header;
+            padding: 12px;
+            border: 1px solid @color-borde;
+            color: @text-color;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid @color-borde;
+            font-size: 15px;
+        }
+
+        tr:hover {
+            background-color: fade(@color-tabla-header, 30%);
+        }
+
+        form {
+            display: inline;
+        }
+    }
+
+    .boton-guardar {
+        background-color: @text-color;
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-size: 16px;
+
+        &:hover {
+            background-color: @color-click-boton;
+        }
+    }
+}

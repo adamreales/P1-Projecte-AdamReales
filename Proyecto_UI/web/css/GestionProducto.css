@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+body .contenedor {
+  width: 80%;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(12, 77, 15, 0.2);
+}
+body h2 {
+  color: #0c4d0f;
+  text-align: center;
+  margin-bottom: 30px;
+}
+body .acciones-superior {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+body .acciones-superior form {
+  margin: 0;
+}
+body .Buscador {
+  margin-bottom: 25px;
+}
+body .Buscador form {
+  display: flex;
+  gap: 15px;
+}
+body .Buscador form input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 2px solid #b6d0b6;
+  border-radius: 8px;
+  font-size: 16px;
+}
+body table {
+  width: 100%;
+  border-collapse: collapse;
+}
+body table th {
+  background-color: #dce8dc;
+  padding: 12px;
+  border: 1px solid #b6d0b6;
+  color: #0c4d0f;
+  text-align: left;
+}
+body table td {
+  padding: 10px;
+  border: 1px solid #b6d0b6;
+  font-size: 15px;
+}
+body table tr:hover {
+  background-color: rgba(220, 232, 220, 0.3);
+}
+body table form {
+  display: inline;
+}
+body .boton-guardar {
+  background-color: #0c4d0f;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+}
+body .boton-guardar:hover {
+  background-color: #188200;
+}

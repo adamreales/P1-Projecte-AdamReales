@@ -1,0 +1,35 @@
+package P1_T4_Model;
+
+
+/**
+ * @author Adam
+ * @version 1.0
+ * @created 23-oct.-2025 16:24:33
+ */
+public class Municipi {
+    private int codi;
+    private String nom;
+
+    public Municipi() {}
+
+    public int getCodi() {
+        return codi;
+    }
+
+    public void setCodi(int codi) {
+        this.codi = codi;
+    }
+
+    public String getNom() {
+        return nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    @Override
+    public String toString() {
+        return "Municipi{" + "codi=" + codi + ", nom='" + nom + '\'' + '}';
+    }
+}

@@ -1,0 +1,58 @@
+@estilo_letra :Arial, Helvetica, sans-serif;
+@text-color:#0c4d0f;
+@color-click-boton: #188200;;
+
+body{
+    font-family: @estilo_letra;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+    .container{
+        text-align: center;
+        padding: 100px;
+        border-radius: 15px;
+        margin-bottom: 15px;
+        box-shadow: 0 0 10px fade(@text-color, 20%);
+        margin-bottom: 20px; /* espacio entre contenedor y imagen */
+
+        h1{
+            color:@text-color;
+            margin-bottom: 30px;
+        }
+
+        .buttons{
+            display: flex;
+            justify-content: center;
+            gap:20px;
+
+            
+            form {
+                display: inline-block;
+            }
+
+            button{
+                background-color: @text-color;
+                color:white;
+                border:none;
+                padding: 12px 25px;
+                border-radius: 8px;
+                font-size: 20px;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                    background-color: @color-click-boton;
+                }
+            }
+        }
+    }
+    img{
+            width: 15%;
+            height: auto;
+        }
+
+}

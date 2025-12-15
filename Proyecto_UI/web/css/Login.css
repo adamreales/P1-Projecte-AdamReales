@@ -1,0 +1,78 @@
+body {
+  background-color: white;
+  font-family: 'Open Sans', sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  color: #0c4d0f;
+  margin-bottom: 10px;
+}
+h2 {
+  font-family: 'Lato', sans-serif;
+  color: #583b11;
+  margin-bottom: 30px;
+}
+p {
+  color: #000;
+  margin: 10px 0;
+}
+strong {
+  color: #1a6a20;
+}
+.logo {
+  width: 200px;
+  height: auto;
+  margin-bottom: 20px;
+}
+.container {
+  background-color: white;
+  border: 2px solid rgba(26, 106, 32, 0.7);
+  border-radius: 10px;
+  width: 350px;
+  margin: 0 auto;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.container h1 {
+  margin-bottom: 20px;
+}
+.container .login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container .login-form input[type="text"],
+.container .login-form input[type="password"] {
+  width: 80%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+.container .login-form input[type="text"]:focus,
+.container .login-form input[type="password"]:focus {
+  outline: none;
+  border-color: #1a6a20;
+  box-shadow: 0 0 4px rgba(26, 106, 32, 0.5);
+}
+.container .login-form .btn {
+  background-color: #1a6a20;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+.container .login-form .btn:hover {
+  background-color: #104114;
+}
+.container .login-form .error {
+  color: red;
+  margin-top: 15px;
+  font-weight: bold;
+}
